@@ -1,0 +1,11 @@
+{
+	"id": "uk.dangibbs.hamwebos",
+	"version": "1.0.0",
+	"vendor": "Dan Gibbs",
+	"type": "web",
+	"main": "src/index.html",
+	"title": "Ham",
+	"icon": "icon.png",
+	"largeIcon": "icon.png",
+	"requiredPermissions": []
+}

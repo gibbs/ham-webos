@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>HAM</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<div id="loading" class="loading" aria-live="polite">
+			<div class="logo" aria-hidden="true">
+				<svg viewBox="0 0 64 64" role="img" focusable="false">
+					<path
+						d="M10 30.5 32 12l22 18.5v21A4.5 4.5 0 0 1 49.5 56h-12V40h-11v16h-12A4.5 4.5 0 0 1 10 51.5z"
+					></path>
+				</svg>
+			</div>
+			<div class="spinner" aria-hidden="true"></div>
+			<p>Loading Ham...</p>
+		</div>
+
+		<div id="fallback" class="fallback" hidden>
+			<div class="logo" aria-hidden="true">
+				<svg viewBox="0 0 64 64" role="img" focusable="false">
+					<path
+						d="M10 30.5 32 12l22 18.5v21A4.5 4.5 0 0 1 49.5 56h-12V40h-11v16h-12A4.5 4.5 0 0 1 10 51.5z"
+					></path>
+				</svg>
+			</div>
+			<p>Opening HAM...</p>
+		</div>
+
+		<script src="app.js"></script>
+	</body>
+</html>
